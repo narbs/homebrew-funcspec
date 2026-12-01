@@ -9,30 +9,30 @@
 class Funcspec < Formula
   desc "Command-line interface for FuncSpec"
   homepage "https://funcspec.net"
-  version "0.2.56" # replaced by release workflow
+  version "0.2.57" # replaced by release workflow
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/narbs/funcspec-cli/releases/download/v#{version}/funcspec-v#{version}-x86_64-apple-darwin.zip"
-      sha256 "f66c668c3e495c1761e6982859ca6b24dce8d1659993510cb5ddd3ee51397069"
+      sha256 "b4d56f0c33221ceec17613747dfacaf609a6a27d505438744921d049bbb69955"
     end
 
     on_arm do
       url "https://github.com/narbs/funcspec-cli/releases/download/v#{version}/funcspec-v#{version}-aarch64-apple-darwin.zip"
-      sha256 "a8b87f7f4a7f31e9a7300022c4ab0f3620b2bed4a32d3ecc02b5735de8c1be3b"
+      sha256 "2ba3a63c3053cdc62044801a4e880cd05cdaba7d9d9c722ce1fd115cd34f86dc"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/narbs/funcspec-cli/releases/download/v#{version}/funcspec-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9b50f08b09915e4cb1afd4882ca8b72c1c24df4b2b028c49645e75bc197e2269"
+      sha256 "fe26ed9598abaa9194fe8b025cfacb97c35793f6cecc91b469da7ec6ef074ff4"
     end
 
     on_arm do
       url "https://github.com/narbs/funcspec-cli/releases/download/v#{version}/funcspec-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bd5f2b58043f9e71c571b42afe934b766567c68bb09310078fcc6f60355a2a1e"
+      sha256 "d2bd996b036bd92e188345429db4db219447ad7a1a2b22097fa4e503dc0ac0a6"
     end
   end
 
